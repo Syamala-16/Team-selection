@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cricket Team Selection</title>
+  <link rel="stylesheet" href="syam 2.css" />
+</head>
+<body>
+
+  <!-- PAGE 1: TEAM SELECTION -->
+  <section id="page1" class="page active">
+    <h1>Select Your Team</h1>
+    <div class="team-captains">
+      <div class="team" data-team="csk">
+        <img src="https://i.pinimg.com/736x/fa/96/84/fa968407065b61b0ea135035cfa38c34.jpg" alt="CSK">
+        <p>Chennai Super Kings</p>
+      </div>
+      <div class="team" data-team="rcb">
+        <img src="https://img-cdn.publive.online/fit-in/640x430/filters:format(webp)/afaqs/media/media_files/2025/11/06/rcb-2025-11-06-01-45-08.png" alt="RCB">
+        <p>Royal Challengers Bengaluru</p>
+      </div>
+      <div class="team" data-team="srh">
+        <img src="https://upload.wikimedia.org/wikipedia/en/5/51/Sunrisers_Hyderabad_Logo.svg" alt="SRH">
+        <p>Sunrisers Hyderabad</p>
+      </div>
+      <div class="team" data-team="kkr">
+        <img src="https://www.kkr.in/static-assets/waf-images/29/5a/53/4-3/article-584-db87d98df38ab90a2bb1f27446b99886.jpg?v=110.09&w=600" alt="KKR">
+        <p>Kolkata Knight Riders</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2: PLAYER SELECTION -->
+  <section id="page2" class="page">
+    <h1 id="teamTitle">Select 11 Players</h1>
+    <div id="playerContainer" class="players"></div>
+    <button id="confirmPlayers">Confirm Players</button>
+  </section>
+
+  <!-- PAGE 3: DISPLAY SELECTED PLAYERS -->
+  <section id="page3" class="page">
+    <h1>Your Selected Players</h1>
+    <ul id="selectedList"></ul>
+    <button id="continueBtn">Continue</button>
+  </section>
+
+  <!-- PAGE 4: READY -->
+  <section id="page4" class="page">
+    <h1>You are ready to play now 🏏</h1>
+  </section>
+
+  <script src="syam 2.js"></script>
+</body>
+</html>
